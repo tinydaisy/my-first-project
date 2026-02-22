@@ -1,0 +1,1358 @@
+<!-- ================================================================
+     KREATIV LABORATORIYA FORBES - GetCourse Version
+     
+     КАК ИСПОЛЬЗОВАТЬ В GETCOURSE:
+     1. Создать страницу → Добавить блок "HTML"
+     2. Вставить ВЕСЬ этот код в блок HTML
+     3. Заменить GETCOURSE_LINK_* на реальные ссылки оплаты
+     
+     ТАРИФЫ:
+     - GETCOURSE_LINK_PAKET_1  = 60 000 ₽ (Пакет 1)
+     - GETCOURSE_LINK_PAKET_2  = 165 000 ₽ (Пакет 2)  
+     - GETCOURSE_LINK_PAKET_3  = 525 000 ₽ (Пакет 3 VIP)
+     - GETCOURSE_LINK_PROBNIK  = 7 000 ₽ (Пробный)
+     ================================================================ -->
+
+<!-- CSS: Elementor + тема -->
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/css/frontend.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/css/widget-heading.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/css/widget-text-editor.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/css/widget-image.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/css/widget-accordion.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/css/widget-video.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/css/widget-divider.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/header-footer-elementor/inc/widgets-css/frontend.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/header-footer-elementor/assets/css/header-footer-elementor.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/plugins/royal-elementor-addons/assets/css/frontend.min.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/themes/futurio/style.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/themes/futurio-child-yes/style.css' type='text/css' />
+<!-- Elementor post-specific CSS (содержит фоновые изображения) -->
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/uploads/elementor/css/post-5.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/uploads/elementor/css/post-4696.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/uploads/elementor/css/post-5048.css' type='text/css' />
+<link rel='stylesheet' href='https://margoforbs.ru/wp-content/uploads/elementor/css/post-5806.css' type='text/css' />
+
+<!-- Inline стили из оригинала -->
+<style>
+.woocommerce form .form-row .required { visibility: visible; }
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;}
+.woocommerce-product-gallery{ opacity: 1 !important; }
+/* Кнопки */
+.single_add_to_cart_button.button21 {
+    background: linear-gradient(135deg, #f1c496, #be9463);
+    color: #fff !important;
+    border: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none !important;
+    display: inline-block;
+    border-radius: 4px;
+    transition: opacity 0.3s;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    letter-spacing: 1px;
+}
+.single_add_to_cart_button.button21:hover { opacity: 0.85; }
+</style>
+
+<a class="skip-link screen-reader-text" href="#site-content">Перейти к содержимому</a><div id="page" class="hfeed site">
+
+		<header id="masthead" itemscope="itemscope" itemtype="https://schema.org/WPHeader">
+			<p class="main-title bhf-hidden" itemprop="headline"><a href="https://margoforbs.ru" title="Маргарита Форбс" rel="home">Маргарита Форбс</a></p>
+					<div data-elementor-type="wp-post" data-elementor-id="5048" class="elementor elementor-5048">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-643cbdd elementor-section-full_width elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="643cbdd" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-72b7ac8" data-id="72b7ac8" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-427272a elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="427272a" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-a680cd2" data-id="a680cd2" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-a62736b elementor-widget elementor-widget-image" data-id="a62736b" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img width="150" height="150" src="https://margoforbs.ru/wp-content/uploads/2023/11/photo_5427091057587376201_m-fotor-bg-remover-20231203174331-150x150.png" class="attachment-thumbnail size-thumbnail wp-image-3441" alt="" srcset="https://margoforbs.ru/wp-content/uploads/2023/11/photo_5427091057587376201_m-fotor-bg-remover-20231203174331-150x150.png 150w, https://margoforbs.ru/wp-content/uploads/2023/11/photo_5427091057587376201_m-fotor-bg-remover-20231203174331-300x300.png 300w, https://margoforbs.ru/wp-content/uploads/2023/11/photo_5427091057587376201_m-fotor-bg-remover-20231203174331-100x100.png 100w, https://margoforbs.ru/wp-content/uploads/2023/11/elementor/thumbs/photo_5427091057587376201_m-fotor-bg-remover-20231203174331-qggdyzhmbx4malyvo3s8ksflh9kiwluw52otvpiapa.png 75w" sizes="(max-width: 150px) 100vw, 150px" />													</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-324d662" data-id="324d662" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-20c5ce7 elementor-icon-list--layout-inline elementor-list-item-link-inline elementor-align-right elementor-widget elementor-widget-icon-list" data-id="20c5ce7" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items elementor-inline-items">
+							<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://t.me/margoforbs_business">
+
+												<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none"><path d="M22.1886 2.99317C21.9451 3.00385 21.708 3.07163 21.4943 3.15723C21.2827 3.24226 20.0646 3.76218 18.2657 4.53126C16.4669 5.30034 14.1286 6.30184 11.8107 7.29493C7.17479 9.2811 2.61926 11.2354 2.61926 11.2354L2.65246 11.2227C2.65246 11.2227 2.37751 11.3146 2.09875 11.5088C1.95937 11.6059 1.80942 11.7313 1.68664 11.9141C1.56386 12.0969 1.4741 12.3559 1.50793 12.6299C1.62674 13.5923 2.62414 13.8652 2.62414 13.8652L2.62804 13.8672L7.07922 15.3906C7.1927 15.7692 8.42927 19.8965 8.70129 20.7705C8.85151 21.2537 8.99212 21.5325 9.13879 21.7227C9.21218 21.8178 9.28909 21.8915 9.37414 21.9453C9.40793 21.9667 9.44346 21.9828 9.47863 21.9971C9.47938 21.9974 9.47983 21.9967 9.48058 21.9971C9.4849 21.999 9.48897 21.9992 9.49328 22.001L9.48156 21.9981C9.48973 22.0014 9.49779 22.0069 9.50597 22.0098C9.52184 22.0153 9.53157 22.0151 9.55187 22.0195C10.0616 22.1975 10.4835 21.8672 10.4835 21.8672L10.5011 21.8535L13.2355 19.3174L17.673 22.7773L17.7286 22.8027C18.5054 23.1476 19.2078 22.9552 19.5968 22.6387C19.9858 22.3221 20.1388 21.9141 20.1388 21.9141L20.1554 21.8711L23.4161 4.87598C23.4996 4.49576 23.5114 4.16711 23.4327 3.87012C23.354 3.57314 23.1629 3.31497 22.923 3.17188C22.6831 3.02879 22.4321 2.98249 22.1886 2.99317ZM22.215 4.00977C22.3139 4.00519 22.3872 4.0165 22.4103 4.03028C22.4334 4.04406 22.4437 4.04225 22.4659 4.12598C22.4881 4.20972 22.5001 4.38609 22.4396 4.66212L22.4376 4.66797L19.1954 21.5645C19.1877 21.5815 19.1202 21.7378 18.9659 21.8633C18.8086 21.9913 18.6335 22.0913 18.1691 21.8965L13.3165 18.1123L13.1798 18.0049L13.1769 18.0078L11.7257 16.919L19.881 7.32423C19.9436 7.25069 19.9837 7.16058 19.9962 7.06478C20.0087 6.96898 19.9932 6.87161 19.9516 6.78442C19.91 6.69724 19.844 6.62398 19.7616 6.57351C19.6792 6.52303 19.584 6.4975 19.4874 6.50001C19.393 6.50246 19.3013 6.53157 19.2228 6.58399L7.42199 14.4512L2.96398 12.9248C2.96398 12.9248 2.5213 12.6785 2.50012 12.5068C2.49894 12.4973 2.49371 12.5059 2.51672 12.4717C2.53972 12.4374 2.59754 12.3796 2.67004 12.3291C2.81503 12.2281 2.98058 12.167 2.98058 12.167L2.99719 12.1611L3.01379 12.1543C3.01379 12.1543 7.56956 10.1999 12.2052 8.21387C14.523 7.22084 16.8609 6.22007 18.6593 5.45118C20.4572 4.68249 21.7563 4.12919 21.8663 4.08497C21.9916 4.03482 22.1161 4.01435 22.215 4.00977ZM16.8068 9.39649L10.6222 16.6729L10.6193 16.6758C10.6096 16.6874 10.6005 16.6995 10.5919 16.7119C10.5821 16.7255 10.573 16.7395 10.5646 16.7539C10.5298 16.8129 10.5076 16.8784 10.4991 16.9463C10.4991 16.9476 10.4991 16.9489 10.4991 16.9502L9.69347 20.5732C9.68008 20.5341 9.6707 20.5198 9.65636 20.4736V20.4727C9.40047 19.6504 8.2338 15.7581 8.07238 15.2197L16.8068 9.39649ZM11.3204 17.8652L12.4318 18.6992L10.7989 20.2129L11.3204 17.8652Z" fill="white"></path></svg>						</span>
+										<span class="elementor-icon-list-text"></span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://WA.me/79638954897">
+
+												<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="100" viewBox="0 0 100 100"><image id="&#x421;&#x43B;&#x43E;&#x439;_1" data-name="&#x421;&#x43B;&#x43E;&#x439; 1" x="3" y="3" width="94" height="94" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAF4AAABeCAYAAACq0qNuAAANYElEQVR4nO1dCbRWVRX++B/KIAiKoAiBIoJKICitFHFWSDQ1E0cQKU1t0LUyQ3FILcuUHErJtWhlkuCIy6ElWAEhKBrmlPNTBgkBB/ApxEt4b7cOfZcu233uvf/97z9c8FvrrPfuvWf8/nPPsM/e+7YQEdQ4dgLQGUAvADvy/7YANrDadQA+A/A+gNUAFgFYCeBDAM212rSWNVAHC10A9AEwCMCeALoB6AGgI3+I1gCamK4AYD2J/hjAUgDvAXgbwAsA3uR1TaFWenxXAIMBHAJgIID9AeyQUd5rAfwDwIsA5gJ4DsDijPJOjWoSvy2AkwCcDGAYgPYVKtcNSzMBTAPwIICGCpW7GapBfH8AZwA4heN2GjRzjG/BkHbIXA7gAQBTAPw9uybGo5LEDwBwOQlPAtcTX+Nk+TrH7mUA1nAsDxPvhqVWALpzLtgbwO4A9uJknAQzAFwHYF4lyKgE8Y7wHwIYExPPEToHwHz2Pkf2v0os203S/QDsB+AgziGdYtI8BOAmAE+VWHY0HPFlCtuIyI0Sj7+IyFki0rWMdQlCJxE5WUQeEZHmmJpNEpEdylWXcjXwJBGpj2jUYhG5SkT2qQDZvtBLRH4kIq9G1HOliHw7L8TfHtOQ8SLStoqE6+CG2++LyMKIet8nIu1qlfgBIvK8p+LrROSKcr66GYRW/AHe97TB/TCH1xrxw0XkM0+FnxCRPWuYcB26iMi9Eb1/dK0Qf0lELx+bI8J1OFFEVnjaNqHaxP/YU7FnRaRvjkkPguv90z1tvKlaxE/yVOjXWwDhOlzuaetjlSZ+nKciV26BpAfh3Cw7WpoKXOypwGlbMOlBONrT9pvLTfxRnoLHbAWkB8Gt4JoMDs4uJp9iZDW9AdQb908DcF9Z5Rq1h6GU7WscCuDJJLUtFNGkR417V26FpIMSzLHGfSff3z5RDglfjTuMV2viVjS8+MJ4g5cnkqRNkvkxRuYvfUH6pmCt88+LS5dkjH9fHSY08ZBhaTHvpkJLhmYeZAiP5PKI1uRip1DdN5Czj33tiRvjbzROcL5VAukncU5YyAPnRfy7mEdw/XNIfCOAkeqe61S/j0wV8TrsYbxCT5bwSt7lWYqGsUFE9s7pkGO17yBf/KiM7lOZNIpIt5SVejQB6QEW5JT41iKyXLVlfrHE9zYIuSplhW6N6N2NnmdDckr+aKMthxVD/CMqcYOItElRkRONirizzlGU0e8mIvuJyBIV59GcEu/C26ot5grQSmiN7eNTVKCOR30a1inOBUa8njkl/hSjLZ8b662E16tEbtzaNkUFrjAqcLwnrhsfP1Jxf5ZT4sFeHsY9ccS7XvqeSnR1ioLdsLRK5TMlJs0NKv6SHBM/VrXFHYt2jiJ+pNFLd09RsB7b14rI9jFprAl9ZE6Jb8ejzzDGhePoDdQZ6noONznF4hAV/2EAn8Tk4dSqn1b3Lk5Rdi1gjSE8PC18ESbeqbYdoyL/LmUjBqnr6QnT/VJdfxXAASnrUG1MUuUPpC7nRoSJH0LFzwDrAPwpZeV3VddJdSCd6Pldde/clHWoNp4yRCuHBf+EiT9YRZobJeSJQCdlVOAEYKuKSH+7uj61CI3fWsNMVZ9Dg3/CxA9WkWanbERLQ/jW5IlrYRLftgDbUds3j9AcDqbN1iaC2tP8JYznUzZ0Fc1fArRIfCrzP3QxDA2K+eFqCdrYoTdtuzYRP1CR00CboTRYTxl+GLslzMf1hnsAbBO6twLAMzklvt44p9749oaJD+Mtg7xisFDFPSJh2oeNFdFtXJ7lEe5NfVnVe2MnL9CEsbdBfCnQr9hxNDaLwgTGC8NZhfwqp6QHeFNdO/PRHgUu/Xqoh6+XWNgMdb0LgG9GxB9rbJYaaQ3YWGJdqo03VPnOZneXAs9Pu6uHpZynOrxqTM5XRsT/rrr+iKSXagNVC1im6uCW210LNFPvqB6WSjw4NofhLPGGe+K2UtezPApDecRyVed2wRjfRZ2QQy0H02Ky0WNv9eSl344RxoYur/hE+VTo4Dq7I74NVRQCNCUQaCWBy+cGFa+vZ8i5Tl27TdMfthDi19LPQgC3VG5VoA5IeIPSHPKMUSrc9v8dlce1YWER4da6l6h7vbimzzs2KD4dv00+vZoWGTXWFTLauP+gcW+CsZpyotSLMqpLtdDC4rPA3WKdupcV8aCl9m/UvX6eoeQo7nzDuIWKUHmFJt7xWyhQdS6sPlfHCSBLXES/BGGMMQh1fmXOMsp1njYOzynx7Qz1vvUFigY+VJGzdmHiRMNfM+5PM8QV9wK4xog7qwgHFBrDKet3fmumGjvkcqKdEvo1bPQkJSLHUnsrjFFlOos83zhXXSYi2xlxfSp/FxZZ5ihPPgtoydK6zOevh6pynTuBMQUKtPR6u1uZesAdACaqe05k8TcjrhuK7jbu30phWhJRszs2/KPn2WDOM29SXNEmQX5poLl0u/IVBY6rS9RDvdzLEt8D8KxBgnUuO5o/lsYJAF7xzAcBOvMHikMPrqicmGM8gC9l3N4+6vq9jaJuvg7fUa/D02V+/dob+jsO93viX+YZLoQWGJZ+4otG3CkRBsMB1ojINSLSI6O23qPyv0VEdgweHqQeflQBhw99Dd0TsbSuGEYa2rhhPEzrFecn507j+RyVV5wG878zMJ13hh+vqHw3WgcGEZyy0WoV4cgyE+/CwZ5GP+CJ34kER8Fyf7LCM4EPFZFpMfldW0L7ehn5DRClSaZfwUsrQDyMWT/AzIi37kwReSOGsADOJrV/TB0O4TBkYU0JvmpOVfktoXuWzYj/qYpUSVXpIzyuqhZGeHGqoxOLqOFHOPwkrcdAzxs1MGW7fqvymRY8C0fS5uKfel7PcoUhHp83/4lxT7UdDQKeUeka2eOKrW9bVQ/XIfZK2WbtHuwii3j3On2iIn6jgsQHPe5DT8+9LYG6+NGcEK+inn+aOuyj3r6GlEPNIKMN+1rEu3C3ipjIWDbj0I22QxYW0dFcOcsfo8pNa5N1m8rnjfBzLRa+U10PMw7Cyw13RnmgZ9e6G+U704yNSVY4XeWTRrHLaVScqe7dv9mV8Uvp1UKlVjdWGBthoOaGg8kisn+G5V1qlJPGHYxezYjekFmJ9C7xXW4EqkV+3wS7zcc4BHXImPQG7rKLzUtP9J/z5GQl2tmowAVVJD4I5yRYOq7kEq4YN4Vu1z7Pk98pKeo5zMhneBLiYWy5l3MrXm3yO9JWyucbMoyX6bDtWK4mujJ9dw5Pp4vIQxHpb0lZRy0jescaMXyJd6YBcBjVHOt16ECjuKUJfoAAqymY00tmC2l9qx1r5GUuyaMyuVll4Cq8aw2RD66vz6Nj6CzwaonLVb1hesUXNyqTvYyGHFVjxIdDH1rWPZ3iB1jJRUUp5U8w8h3hix/lr+bryh3WBwD2APBpmdbPWWIwVcOdyveXuRdpz7Nf8Os5S3n4MZs+41eXUP6+hj3BnLDNk0bUJx60BeBfc0I6+AGW5/h/gaf8bULEr+URXFaYZuRj6RNtgo/4FoY6RVqbqGqjuUQjizhM5kgQxhVxir++oca9nv9U9/rznPML/B9jDU9MLyQxlvOp8A1T1wszMFbY0nCMQfo6zo2x8BF/vLp+PMeWd+XA3uREY7RhiGDCIn4XWnmH8eecEFIJDKQ+qMZlnknWhDW5HqjMHdcmddu6FWAAudAqjk7t8Ppimm/1+KHqeka1PstWYziOsnlN+gOGDD8WFvHaJvWL3g6cA+Axpc7usCCtIq0mvo+hvZtXq+osUMdTOe0CBRxeUrt00cRrq7xlXJdujTiAQ8vZRtuncnhJ/aFeTfwIdT3dsNDY0lGgEut8TqYa44zz1KIRXtV05IcIw3iixLz3oZel/jTTn1jLn3Om9fnV3LlrOEvI8zMziAuJKrUQv5G6isWIRt3Jzg9oVKCdeArl3Zl8wCrjcEKMOHkunZNmVm744jpV2MyYxO1I9Pn8NNFbRci/n2e6ah6stKcO5uyIeq4v15d+whf6wFebvNRR+dOpoU316LcXi0aqaLgDlpYVIvwAfgjS8gIbxuPl/IhYIJ3sSUPgYJ3aRKuLegp9BnGW1+LPOGygC5WVzC/KX/1imuQsoB+D+gw8d9Sxzl/hxvCwBNYu8zm5PlRi2ZEIiD9Pmbys54mT9qaXBIu46ZpHT3SBVNNNtD8pYsPxNk913mEeyxjW8kAmENoFrrfa8mv33UluL07q1kRpwTn0+XmlPjbjiHeV/AWAE1OkX09yFnCj9aIhx9dwx2Sj+JWBninKbObpUfib3Z1SfjB9A+2k7irB1WMqOOLHsScmtXp7na/jLBKe1pvTtjSZP5ViitYJ0mSFlzmUTPV826rsaMlzyCjSg548jydQL2VUqc94bDaZh9FuDjmS88l+hlykFNST7NmccxZUnurN4Xr8Dtz+3kSHPS/xoHgOLaG1KXwl0JdzQj/uHrvRfLIDQ6vQGB94IGmg07gPOJnXU9zxGoe/mvrqTjC5OrPvC+knZj57h3Y1Ww24N9HNAztzonedxHmUcsQHO2BHvJtrnL9Lt7t0dqSO/OBv7QHAfwHIPQTib/2lzgAAAABJRU5ErkJggg=="></image></svg>						</span>
+										<span class="elementor-icon-list-text"></span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://www.youtube.com/channel/UCC7TaTfEZpqYPBClTFKw_OQ">
+
+												<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none"><path d="M23.4791 6.68746C23.3554 6.19309 23.1034 5.74014 22.7485 5.37434C22.3937 5.00854 21.9486 4.74286 21.4583 4.60413C19.6666 4.16663 12.4999 4.16663 12.4999 4.16663C12.4999 4.16663 5.33328 4.16663 3.54161 4.64579C3.05124 4.78453 2.60617 5.05021 2.25135 5.41601C1.89652 5.7818 1.64452 6.23476 1.52078 6.72913C1.19288 8.54741 1.03248 10.3919 1.04161 12.2395C1.02992 14.101 1.19033 15.9596 1.52078 17.7916C1.65719 18.2706 1.91485 18.7064 2.26884 19.0567C2.62284 19.4071 3.06122 19.6602 3.54161 19.7916C5.33328 20.2708 12.4999 20.2708 12.4999 20.2708C12.4999 20.2708 19.6666 20.2708 21.4583 19.7916C21.9486 19.6529 22.3937 19.3872 22.7485 19.0214C23.1034 18.6556 23.3554 18.2027 23.4791 17.7083C23.8045 15.9037 23.9649 14.0732 23.9583 12.2395C23.97 10.378 23.8096 8.51944 23.4791 6.68746V6.68746Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M10.1562 15.6459L16.1458 12.2396L10.1562 8.83337V15.6459Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>						</span>
+										<span class="elementor-icon-list-text"></span>
+											</a>
+									</li>
+						</ul>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				</header>
+
+			<div data-elementor-type="wp-page" data-elementor-id="4696" class="elementor elementor-4696">
+						<div class="elementor-section elementor-top-section elementor-element elementor-element-40751113 elementor-section-height-min-height elementor-reverse-tablet elementor-reverse-mobile elementor-section-items-top elementor-section-content-top elementor-section-boxed elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="40751113" data-element_type="section" id="header" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-extended">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9b45b4b" data-id="9b45b4b" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-section elementor-inner-section elementor-element elementor-element-346dc4 elementor-section-content-top elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="346dc4" data-element_type="section" id="title-block">
+						<div class="elementor-container elementor-column-gap-narrow">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-28fd88a1" data-id="28fd88a1" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;slideshow&quot;,&quot;background_slideshow_gallery&quot;:[],&quot;background_slideshow_loop&quot;:&quot;yes&quot;,&quot;background_slideshow_slide_duration&quot;:5000,&quot;background_slideshow_slide_transition&quot;:&quot;fade&quot;,&quot;background_slideshow_transition_duration&quot;:500}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-4016a8fe elementor-widget elementor-widget-heading" data-id="4016a8fe" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h4 class="elementor-heading-title elementor-size-default">Старт 5 мая. 6 недель </h4>		</div>
+				</div>
+				<div class="elementor-element elementor-element-45399433 elementor-widget elementor-widget-heading" data-id="45399433" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h4 class="elementor-heading-title elementor-size-default">Авторский проект Маргариты Форбс <br>Как бесплатно привлекать клиентов через таланты</h4>		</div>
+				</div>
+				<div class="elementor-element elementor-element-654eb334 elementor-widget__width-inherit elementor-widget-tablet__width-inherit elementor-widget elementor-widget-heading" data-id="654eb334" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h1 class="elementor-heading-title elementor-size-default">«КРЕАТИВНАЯ <br>ЛАБОРАТОРИЯ ФОРБС»</h1>		</div>
+				</div>
+				<div class="elementor-element elementor-element-fd219eb elementor-tablet-align-left elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="fd219eb" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-button-wrapper">
+			<a class="elementor-button elementor-button-link elementor-size-sm" href="#oplatit">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">КУПИТЬ</span>
+					</span>
+					</a>
+		</div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</div>
+					</div>
+		</div>
+					</div>
+		</div>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-4b3946fe elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="4b3946fe" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4dc1d929" data-id="4dc1d929" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-2ea83f06 title_block elementor-widget elementor-widget-heading" data-id="2ea83f06" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default">СТАНЬ ИЗ NoNAME УЗНАВАЕМЫМ ЭкСПЕРТОМ</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-6df9342 elementor-widget elementor-widget-text-editor" data-id="6df9342" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<p>Программа для разносторонних и талантливых экспертов, rто хочет креативно и понятно доносить смыслы и ценности своего продукта через свои таланты </p>						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-a8998dd elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="a8998dd" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-f87815d" data-id="f87815d" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-5c49416 title_block elementor-widget elementor-widget-heading" data-id="5c49416" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default">ДЛЯ КОГО 
+
+<span style="background-color: #B70606;
+	box-shadow: -5px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;">ЛАБОРАТОРИЯ:</span>
+
+</span>
+</h2>		</div>
+				</div>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-e7f5c1d elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="e7f5c1d" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-123e155" data-id="123e155" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+					<div class="elementor-background-overlay"></div>
+						<div class="elementor-element elementor-element-60b9632 elementor-widget elementor-widget-text-editor" data-id="60b9632" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<p class="p1" style="text-align: center;"><span style="color: #f1c496; font-weight: 400;">ДЛЯ NONAME ЭКСПЕРТОВ, ПРОДЮСЕРОВ И ПРЕДПРИНИМАТЕЛЕЙ:</span><span class="Apple-converted-space"> </span></p><ul><li><p class="p1">НАДОЕЛО БЫТЬ NoName : малоизвестным экспертом или быть серым кардиналом-продюсером и неизвестным основателем своего бизнеса</p></li><li>ОБИДНО,  что многие ТОПы рынка не умнее и не экспертнее вас, но к ним идут клиенты лиш потому, что у них есть личный бренд   </li><li><p class="p1">ХОТИТЕ УЗНАВАЕМОСТИ И УСИЛИТЬ ЛИЧНЫЙ БРЕНД, выступать спикером, набрать аудиторию в канал и чтобы аудитория запоминала</p></li></ul>						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-3c832e9" data-id="3c832e9" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+					<div class="elementor-background-overlay"></div>
+						<div class="elementor-element elementor-element-879a83b elementor-widget elementor-widget-text-editor" data-id="879a83b" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<p class="p1"><span style="color: #f1c496; font-weight: 400;">ДЛЯ РАЗНОСТОРОННИХ, И ГЛУБОКИХ, НО СКРОМНЫХ ПРОФЕССИОНАЛОВ </span><span class="Apple-converted-space"> </span></p>
+
+<ul>
+ 	<li>
+<p class="p1">МНОГО ЭКСПЕРТНОСТИ и разных методик и не знаете, как донести ценность своих продуктов и услуг, чтобы быстрее принимали решение и покупали. Не привыкли хвастаться , хотя понимаете что сильный эксперт, есть кейсы и можете довести до результата 
+</p>
+</li>
+ 	<li>
+<p class="p1">ХОТИТЕ ПРИВЛЕКАТЬ ОСОЗНАННУЮ И ПЛАТЕЖЕСПОСОБНУЮ АУДИТОРИЮ, поднять и продавать без длительного согревания клиентов. Хотите раскрыть в себе креатив и творчество и уверенно заявлять о себе и своих результатах и продавать</p>
+</li>
+ 	
+</ul>						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-df5440c" data-id="df5440c" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+					<div class="elementor-background-overlay"></div>
+						<div class="elementor-element elementor-element-f5f5b8f elementor-widget elementor-widget-text-editor" data-id="f5f5b8f" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<span style="color: #f1c496; font-weight: 400;">КТО ПРОДВИГАЕТСЯ ЧЕРЕЗ ОНЛАЙН И ОФЛАЙН &#8211; СОЦ. СЕТИ, НЕТВОРКИНГИ, СПИКЕРСТВО 
+: </span>
+<ul>
+ 	<li>НАДОЕЛО СЛИВАТЬ ДЕНЬГИ И ВРЕМЯ на продвижение. Действий делаете много, а число подписок, заявок и продаж не соответствует объему затрачиваемых сил и средств
+</li>
+ 	<li>ХОТИТЕ БОЛЬШЕ ЗАЯВОК с нетворкингов, соц. cетей, выступлений и трафика. Хотите монетизировать имеющуюся базу клиентов без дополнительных вложений</li>
+
+</ul>						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-7dfa0be" data-id="7dfa0be" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+					<div class="elementor-background-overlay"></div>
+						<div class="elementor-element elementor-element-2f77cac elementor-widget elementor-widget-text-editor" data-id="2f77cac" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<span style="color: #f1c496; font-weight: 400;">ДЛЯ ТВОРЧЕСКИХ И ТАЛАНТЛИВЫХ ЛЮДЕЙ
+: </span>
+<ul>
+ 	<li>Не знаете как соединить свои таланты с маркетингом, чтобы не быть душными, но и не стать «клоунами»</li>
+ 	<li>Хочется больше творчества в контенте и раскрыться разными гранями личности</li>
+</ul>						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-cc9eaa3 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="cc9eaa3" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-10ae026" data-id="10ae026" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-426006b7 title_block elementor-widget elementor-widget-heading" data-id="426006b7" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span class="title_block">Какой <span style="background-color: #B70606;
+	box-shadow: -5px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;"> результат</span> <span style="color:#fff">вы получите</span></span></h2>		</div>
+				</div>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-43d297e elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="43d297e" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-a08bfa8 elementor-hidden-tablet" data-id="a08bfa8" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-d79dba6 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="d79dba6" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Снимите 5 и более креативных видео о продукте</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Новый уровень клиентов с более высоким чеком за счет проявленности, смыслов и заметности</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Регулярный поток клиентов и подписчиков – за счет системы привлечения без вложений</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Наполненная и творческая жизнь – за счет соединения талантов с маркетингом </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Создадите себе 5 креативных видео о продукте для захвата внимания</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Усилите свой личный бренд выступлениями </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Научитесь креативно доносить ценность своих продуктов</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Освоите технологию пробития баннерной слепоты и привлечения без вложений</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Станете уверенно проявляться и продавать</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-check"></i>						</span>
+										<span class="elementor-icon-list-text">Научитесь управлять сарафаном и привлекать 20-50% аудитории руками самой аудитории</span>
+									</li>
+						</ul>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-fb41188 elementor-section-content-middle elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="fb41188" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-8491d65" data-id="8491d65" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-eba8667 title_block elementor-widget elementor-widget-heading" data-id="eba8667" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span class="title_block">После  <span style="background-color: #B70606;
+	box-shadow: -5px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;"> "КРЕАТИВНОЙ ЛАБОРАТОРИИ"</span> <span style="color:#fff">вы НАУЧИТЕСЬ СНИМАТЬ ТАКИЕ ВИДЕО</span></span></h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-39218bc elementor-widget elementor-widget-smartslider" data-id="39218bc" data-element_type="widget" data-widget_type="smartslider.default">
+				<div class="elementor-widget-container">
+			<div class="n2-section-smartslider fitvidsignore  n2_clear" data-ssid="5" tabindex="0" role="region" aria-label="Slider"><div id="n2-ss-5-align" class="n2-ss-align"><div class="n2-padding"><div id="n2-ss-5" data-creator="Smart Slider 3" data-responsive="auto" class="n2-ss-slider n2-ow n2-has-hover n2notransition  ">
+
+
+
+<div class="n2-ss-slider-wrapper-inside">
+        <div class="n2-ss-slider-1 n2_ss__touch_element n2-ow">
+            <div class="n2-ss-slider-2 n2-ow">
+                                                <div class="n2-ss-slider-3 n2-ow">
+
+                    <div class="n2-ss-slide-backgrounds n2-ow-all"><div class="n2-ss-slide-background" data-public-id="1" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="2" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="3" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="4" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div></div>                    <div class="n2-ss-slider-4 n2-ow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" data-related-device="desktopPortrait" class="n2-ow n2-ss-preserve-size n2-ss-preserve-size--slider n2-ss-slide-limiter"></svg><div data-first="1" data-slide-duration="0" data-id="34" data-slide-public-id="1" data-title="1" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-34"><div role="note" class="n2-ss-slide--focus">1</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-WckbQFHjj2s5" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-BqtoLnNre1d0" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-BqtoLnNre1d0-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-HVDlhnm4DO1n" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-HVDlhnm4DO1n-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-T5oaari44mgH" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-T5oaari44mgH-inner"><div class="n2-ss-layer n2-ow n-uc-zoFntm01jC1r" data-pm="normal" data-sstype="layer"><div id="n2-ss-5item1" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-5item1-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" data-skip-lazy="1" src="https://i.ytimg.com/vi/fzt_rX3y22w/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-PZI3n81LhHby" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-PZI3n81LhHby-inner"><div class="n2-ss-layer n2-ow n-uc-p0nBeDHsndCc" data-pm="normal" data-sstype="layer"><div id="n2-ss-5item2" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-5item2-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" data-skip-lazy="1" src="https://i.ytimg.com/vi/H3r6s5oMVCE/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="40" data-slide-public-id="2" data-title="5" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-40"><div role="note" class="n2-ss-slide--focus">5</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-lDdcoWRfe17V" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-5AJC4zbmQMVp" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-5AJC4zbmQMVp-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-oRpUhzh550uM" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-oRpUhzh550uM-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-879Uvoq8tGbV" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-879Uvoq8tGbV-inner"><div class="n2-ss-layer n2-ow n-uc-axEup4yK9vBi" data-pm="normal" data-sstype="layer"><div id="n2-ss-5item3" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-5item3-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/d_m0pFZTo80/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-uIqrKDyurIbh" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-uIqrKDyurIbh-inner"><div class="n2-ss-layer n2-ow n-uc-c5D6kavCKnH1" data-pm="normal" data-sstype="layer"><div id="n2-ss-5item4" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-5item4-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/nbTMkZB4VcM/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="41" data-slide-public-id="3" data-title="4" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-41"><div role="note" class="n2-ss-slide--focus">4</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-OZ69UN9Az7K1" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-mZPKGMITjXCs" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-mZPKGMITjXCs-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-ivRNQotmCvXX" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-ivRNQotmCvXX-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-UAcKER8EdbcQ" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-UAcKER8EdbcQ-inner"><div class="n2-ss-layer n2-ow n-uc-g9xrwkeSDzZN" data-pm="normal" data-sstype="layer"><div id="n2-ss-5item5" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-5item5-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/l6_y6BM_294/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-LVvKty2Pnnjd" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-LVvKty2Pnnjd-inner"><div class="n2-ss-layer n2-ow n-uc-8SCRvaky5QQW" data-pm="normal" data-sstype="layer"><div id="n2-ss-5item6" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-5item6-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/4j8Sn5C5brE/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="42" data-slide-public-id="4" data-title="4" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-42"><div role="note" class="n2-ss-slide--focus">4</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-jxXW2PCvKsjZ" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-Iu6dQtas0Ze3" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-Iu6dQtas0Ze3-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-sP7g1w9agwJU" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-sP7g1w9agwJU-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-TSVIF7HINFMw" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-TSVIF7HINFMw-inner"><div class="n2-ss-layer n2-ow n-uc-zpg8Gnhekgl2" data-pm="normal" data-sstype="layer"><div id="n2-ss-5item7" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-5item7-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/G4NVdjd0r5E/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-kJdjLwnzHmTV" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-kJdjLwnzHmTV-inner"><div class="n2-ss-layer n2-ow n-uc-V3zYLUmGCeMa" data-pm="normal" data-sstype="layer"><div id="n2-ss-5item8" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-5item8-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/h4GCG3ME3kk/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div>                    </div>
+
+                                    </div>
+            </div>
+        </div>
+        <div class="n2-ss-slider-controls n2-ss-slider-controls-absolute-left-center"><div style="--widget-offset:15px;" class="n2-ss-widget n2-style-107cb0e4b96e295f0c4852cfc0854d07-heading nextend-arrow n2-ow-all nextend-arrow-previous  nextend-arrow-animated-fade" id="n2-ss-5-arrow-previous" role="button" aria-label="previous arrow" tabindex="0"><img loading="lazy" decoding="async" width="32" height="32" class="skip-lazy" data-skip-lazy="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICAgIDxwYXRoIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOCIgZmlsbC1ydWxlPSJldmVub2RkIgogICAgICAgICAgZD0iTTE4Ljk5NTggOC45OTA3YzAtLjQyNC0uMjA0LS43MjMtLjYxLS44OTgtLjQwOS0uMTczLS43NzItLjEwNC0xLjA5My4yMDlsLTcuMDA2IDYuOTc1Yy0uMjAxLjE5OS0uMjk3LjQzNy0uMjg2LjcxNiAwIC4yNjcuMDk2LjQ5OC4yODYuNjg5bDcuMDA2IDcuMDAxYy4zMjEuMzIxLjY4NC4zODkgMS4wOTMuMjA5LjQwNi0uMTc0LjYxLS40ODIuNjEtLjkyMlY4Ljk5MDd6Ii8+Cjwvc3ZnPg==" alt="previous arrow"></div></div><div class="n2-ss-slider-controls n2-ss-slider-controls-absolute-right-center"><div style="--widget-offset:15px;" class="n2-ss-widget n2-style-107cb0e4b96e295f0c4852cfc0854d07-heading nextend-arrow n2-ow-all nextend-arrow-next  nextend-arrow-animated-fade" id="n2-ss-5-arrow-next" role="button" aria-label="next arrow" tabindex="0"><img loading="lazy" decoding="async" width="32" height="32" class="skip-lazy" data-skip-lazy="1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0xMiA4Ljk5YzAtLjQyMy4yMDQtLjcyMi42MS0uODk3LjQwOC0uMTczLjc3Mi0uMTA0IDEuMDkyLjIxbDcuMDA2IDYuOTc0Yy4yMDIuMi4yOTguNDM3LjI4Ny43MTYgMCAuMjY3LS4wOTYuNDk4LS4yODcuNjlsLTcuMDA2IDdjLS4zMi4zMi0uNjg0LjM5LTEuMDkyLjIxLS40MDYtLjE3NS0uNjEtLjQ4My0uNjEtLjkyM1Y4Ljk5eiIKICAgICAgICAgIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOCIgZmlsbC1ydWxlPSJldmVub2RkIi8+Cjwvc3ZnPg==" alt="next arrow"></div></div></div></div><ss3-loader></ss3-loader></div></div><div class="n2_clear"></div></div>		</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-28b7a41b elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="28b7a41b" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-63a09225" data-id="63a09225" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-16fe245 title_block elementor-widget elementor-widget-heading" data-id="16fe245" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span style="background-color: #B70606;
+	box-shadow: -5px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;">КТО ВЕДЕТ</span>
+   "КРЕАТИВНУЮ ЛАБОРАТОРИЮ ФОРБС" <span style="color:#fff">    </span>
+</h2>		</div>
+				</div>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-8df2441 elementor-section-content-top elementor-section-full_width elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="8df2441" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-76b1cef7" data-id="76b1cef7" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-423e1c0c elementor-widget elementor-widget-image" data-id="423e1c0c" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img decoding="async" src="https://margoforbs.ru/wp-content/uploads/elementor/thumbs/FullSizeRender-3-qufrrvkgxhv6d1o1m8dozkd5nydawy6w4vf3elvkou.jpg" title="FullSizeRender 3" alt="FullSizeRender 3" loading="lazy" />													</div>
+				</div>
+				<div class="elementor-element elementor-element-33980197 elementor-widget elementor-widget-text-editor" data-id="33980197" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<p><span style="color: #f1c496; font-weight: 600;">МОЯ ФИЛОСОФИЯ:</span><span style="font-size: 18px;"> Благодаря креативным решениям и соединению таоантов с маркетингом <span style="color: #f1c496; font-weight: 600;">даже NoName </span>эксперт и предприниматель без раскрученных блогов и вложений может <span style="color: #f1c496; font-weight: 600;">стать узнаваемым и жить по версии Форбс</span></span></p>						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-487a03fd" data-id="487a03fd" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-745b59a9 elementor-widget elementor-widget-text-editor" data-id="745b59a9" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<div class="title_line">
+<h3>Маргарита <b><span style="color: #f1c496;">ФОРБС</span> </b></h3>
+</div> 						</div>
+				</div>
+				<div class="elementor-element elementor-element-7883a06c elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="7883a06c" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" viewBox="0 0 11 10" fill="none"><rect x="0.306641" width="10" height="10" fill="url(#paint0_linear_557_190)"></rect><defs><linearGradient id="paint0_linear_557_190" x1="5.30664" y1="0" x2="5.30664" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Эксперт <b><span style="color: #f1c496;">креативного маркетинга </span> </b> и продаж без вложений</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" viewBox="0 0 11 10" fill="none"><rect x="0.306641" width="10" height="10" fill="url(#paint0_linear_557_190)"></rect><defs><linearGradient id="paint0_linear_557_190" x1="5.30664" y1="0" x2="5.30664" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><b><span style="color: #f1c496;">Независимый </span> </b>финансовый консультант </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" viewBox="0 0 11 10" fill="none"><rect x="0.306641" width="10" height="10" fill="url(#paint0_linear_557_190)"></rect><defs><linearGradient id="paint0_linear_557_190" x1="5.30664" y1="0" x2="5.30664" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><span style="color: #f1c496;"><b>Свой список Форбс </b></span> из кейсов в <span style="color: #f1c496;"><b>27 нишах </b></span> на сумму <span style="color: #f1c496;"><b>более 20 млн р </b></span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" viewBox="0 0 11 10" fill="none"><rect x="0.306641" width="10" height="10" fill="url(#paint0_linear_557_190)"></rect><defs><linearGradient id="paint0_linear_557_190" x1="5.30664" y1="0" x2="5.30664" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><span style="color: #f1c496;"><b>20-50% </b></span> аудитории привлекаю  <span style="color: #f1c496;"><b>руками самой аудитории </b></span> за счет <span style="color: #f1c496;"><b>уникальной реферальной системы</b></span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" viewBox="0 0 11 10" fill="none"><rect x="0.306641" width="10" height="10" fill="url(#paint0_linear_557_190)"></rect><defs><linearGradient id="paint0_linear_557_190" x1="5.30664" y1="0" x2="5.30664" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Кандидат <b><span style="color: #f1c496;">физ-мат</span> </b>  наук</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" viewBox="0 0 11 10" fill="none"><rect x="0.306641" width="10" height="10" fill="url(#paint0_linear_557_190)"></rect><defs><linearGradient id="paint0_linear_557_190" x1="5.30664" y1="0" x2="5.30664" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Спикер  <b><span style="color: #f1c496;">Edportal, ЭКСПО</span></b> и <b><span style="color: #f1c496;">федеральных</span></b> и региональных  <b><span style="color: #f1c496;">СМИ</span></b></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" viewBox="0 0 11 10" fill="none"><rect x="0.306641" width="10" height="10" fill="url(#paint0_linear_557_190)"></rect><defs><linearGradient id="paint0_linear_557_190" x1="5.30664" y1="0" x2="5.30664" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Организатор онлайн-конференции <b> <span style="color: #f1c496;"> «i-ViSiON» на 500+ экспертов и предпринимателей</span></b></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="11" height="10" viewBox="0 0 11 10" fill="none"><rect x="0.306641" width="10" height="10" fill="url(#paint0_linear_557_190)"></rect><defs><linearGradient id="paint0_linear_557_190" x1="5.30664" y1="0" x2="5.30664" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Зам. председателя <b><span style="color: #f1c496;">комитета по личному бренду</span></b> БРО <b><span style="color: #f1c496;">«Опора России»</span></b></span>
+									</li>
+						</ul>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-6c232404 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="6c232404" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1cb1058c" data-id="1cb1058c" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-8244d5e title_block elementor-widget elementor-widget-heading" data-id="8244d5e" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span style="background-color: #B70606;
+	box-shadow: -5px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;">ПРОГРАММА:</span>  6 НЕДЕЛЬ
+
+</span>
+</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-3927d85 elementor-widget elementor-widget-accordion" data-id="3927d85" data-element_type="widget" data-widget_type="accordion.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-accordion">
+							<div class="elementor-accordion-item">
+					<div id="elementor-tab-title-5991" class="elementor-tab-title" data-tab="1" role="button" aria-controls="elementor-tab-content-5991" aria-expanded="false">
+													<span class="elementor-accordion-icon elementor-accordion-icon-left" aria-hidden="true">
+															<span class="elementor-accordion-icon-closed"><i class="fas fa-plus"></i></span>
+								<span class="elementor-accordion-icon-opened"><i class="fas fa-minus"></i></span>
+														</span>
+												<a class="elementor-accordion-title" tabindex="0">БЛОК 1 </a>
+					</div>
+					<div id="elementor-tab-content-5991" class="elementor-tab-content elementor-clearfix" data-tab="1" role="region" aria-labelledby="elementor-tab-title-5991"><p><span style="font-family: Roboto, sans-serif; letter-spacing: 0px; color: #f1c496;">«КАРТА ЛИЧНОГО БРЕНДА» &#8211; 2 вебинара</span></p><ol><li>Усилите <b>образ себя </b>как эксперта и личности</li><li>Сформулируете <b>продающие смыслы </b>вашего продукта или услуги</li><li>Составите «<b>Карту личного бренда</b>»</li><li>Научитесь <b>вызывать доверие </b>и <b>управлять ассоциацией </b>людей о вас и вашем продукте</li></ol></div>
+				</div>
+							<div class="elementor-accordion-item">
+					<div id="elementor-tab-title-5992" class="elementor-tab-title" data-tab="2" role="button" aria-controls="elementor-tab-content-5992" aria-expanded="false">
+													<span class="elementor-accordion-icon elementor-accordion-icon-left" aria-hidden="true">
+															<span class="elementor-accordion-icon-closed"><i class="fas fa-plus"></i></span>
+								<span class="elementor-accordion-icon-opened"><i class="fas fa-minus"></i></span>
+														</span>
+												<a class="elementor-accordion-title" tabindex="0">БЛОК 2</a>
+					</div>
+					<div id="elementor-tab-content-5992" class="elementor-tab-content elementor-clearfix" data-tab="2" role="region" aria-labelledby="elementor-tab-title-5992"><p><span style="font-family: Roboto, sans-serif; letter-spacing: 0px; color: #f1c496;">«МАСШТАБ ВЛИЯНИЯ» </span><span style="color: #f1c496; font-family: Roboto, sans-serif; letter-spacing: 0px;">&#8211; 2 вебинара</span><span style="font-family: Roboto, sans-serif; letter-spacing: 0px; color: #f1c496;"><br /></span></p><ol><li><p><b>Масштабируете</b> свои действия для охвата большего количества аудитории</p></li><li><p>Внедрите чат-бот с реферальной системой и <b>автоматизируете</b> бизнес-процессы</p></li><li><p>Научитесь привлекать <b>20-50</b><b>%</b> аудитории <b>чужими </b><b>руками</b></p></li><li><p><b></b>Узнаете, как выстраивать <b>партнерства с </b><b>ТОПами</b><b> рынка</b> и создавать свои <b>именные </b><b>конференции</b></p></li></ol></div>
+				</div>
+							<div class="elementor-accordion-item">
+					<div id="elementor-tab-title-5993" class="elementor-tab-title" data-tab="3" role="button" aria-controls="elementor-tab-content-5993" aria-expanded="false">
+													<span class="elementor-accordion-icon elementor-accordion-icon-left" aria-hidden="true">
+															<span class="elementor-accordion-icon-closed"><i class="fas fa-plus"></i></span>
+								<span class="elementor-accordion-icon-opened"><i class="fas fa-minus"></i></span>
+														</span>
+												<a class="elementor-accordion-title" tabindex="0">БЛОК 3</a>
+					</div>
+					<div id="elementor-tab-content-5993" class="elementor-tab-content elementor-clearfix" data-tab="3" role="region" aria-labelledby="elementor-tab-title-5993"><p><span style="font-family: Roboto, sans-serif; letter-spacing: 0px; color: #f1c496;">«ПРОДАЮЩИЕ СОСТОЯНИЯ » &#8211; 2</span><span style="color: #f1c496; font-family: Roboto, sans-serif; letter-spacing: 0px;"> вебинара</span><span style="font-family: Roboto, sans-serif; letter-spacing: 0px; color: #f1c496;"><br /></span></p><ol><li>Узнаете, какие состояния <b>продают и притягиваю к вам людей</b></li><li><b></b>Научитесь <b>уверенно проявляться и продавать </b>из разных состояний</li><li>Научитесь <span style="font-weight: bold;">твердо заявлять </span>о себе и обретете <b>независимость</b> от чужого мнения</li><li>Научитесь <b>креативно пробивать баннерную слепоту в переписках</b></li><li>Научитесь <b>продавать</b><b>,</b><b> не продавая</b>, через чаты и <b>нативную коммуникацию</b></li><li><b></b>Почувствуете <b>свободу</b> самовыражения</li></ol></div>
+				</div>
+							<div class="elementor-accordion-item">
+					<div id="elementor-tab-title-5994" class="elementor-tab-title" data-tab="4" role="button" aria-controls="elementor-tab-content-5994" aria-expanded="false">
+													<span class="elementor-accordion-icon elementor-accordion-icon-left" aria-hidden="true">
+															<span class="elementor-accordion-icon-closed"><i class="fas fa-plus"></i></span>
+								<span class="elementor-accordion-icon-opened"><i class="fas fa-minus"></i></span>
+														</span>
+												<a class="elementor-accordion-title" tabindex="0">БЛОК 4</a>
+					</div>
+					<div id="elementor-tab-content-5994" class="elementor-tab-content elementor-clearfix" data-tab="4" role="region" aria-labelledby="elementor-tab-title-5994"><p><span style="font-family: Roboto, sans-serif; letter-spacing: 0px; color: #f1c496;">«КРЕАТИВНЫЙ МАРКЕТИНГ» </span><span style="color: #f1c496; font-family: Roboto, sans-serif; letter-spacing: 0px;">&#8211; 2 вебинара</span><span style="font-family: Roboto, sans-serif; letter-spacing: 0px; color: #f1c496;"><br /></span></p><ol><li>Научитесь генерировать <b>креативные</b> идеи</li><li>Научитесь <b>быстро создавать </b>разные <b>лид</b><b>-магниты</b></li><li><b></b>Научитесь использовать <b>комбинации нейросетей </b>для генерации контента, фото и видео</li><li>Научитесь <b>писать</b> <b>креативные</b> <b>сценарии</b> <b>прогревов</b></li><li><b></b>Научитесь <b>зацеплять</b> внимание холодной аудитории <b>одним видео</b></li><li><b></b>Освоите простые, но эффективные способы <b>видео-монтажа</b></li></ol></div>
+				</div>
+								</div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-756b0f8 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="756b0f8" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5e06e14" data-id="5e06e14" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-92c9194 title_block elementor-widget elementor-widget-heading" data-id="92c9194" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span style="background-color: #B70606;
+	box-shadow: -5px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;">БОНУСЫ:</span>   ПО ВЕРСИИ ФОРБС
+
+</span>
+</h2>		</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-42bbbc4 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="42bbbc4" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-dc74cb8" data-id="dc74cb8" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-101d8f5 elementor-widget elementor-widget-image" data-id="101d8f5" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img decoding="async" src="https://margoforbs.ru/wp-content/uploads/2025/04/ivision.png" title="ivision" alt="ivision" loading="lazy" />													</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-101dfc2 elementor-section-content-middle elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="101dfc2" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-94168e4" data-id="94168e4" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-1dd1e65 elementor-widget elementor-widget-text-editor" data-id="1dd1e65" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<ul>
+<li>Онлайн площадка на 500+ человек</li>
+<li>Выступления между конференциями или на одной онлайн-сцене с ТОПами рынка (в зависимости от тарифа)</li>
+<li><b>300-400 подписчиков в ваш тг-канал (в пакете 3)</b></li><li><b>50-100 зрителей в прямом эфире</b></li>
+<li><b>Регалии спикера &#8220;i-ViSiON&#8221;</b></li><li><b>Выход на новый социальный уровень узнаваемости&nbsp;</b></li>
+</ul>						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-02e7f5d" data-id="02e7f5d" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-30d0fa4 title_block elementor-widget elementor-widget-heading" data-id="30d0fa4" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span class="title_block">УЧАСТИЕ С ВОЗМОЖНОСТЬЮ ВЫСТУПИТЬ <span style="color:#fff">НА ОНЛАЙН-КОНФЕРЕНЦИИ "i-ViSION"</span></span></h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-8684a15 elementor-widget elementor-widget-button" data-id="8684a15" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-button-wrapper">
+			<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="#oplatit">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">ОПЛАТИТЬ</span>
+					</span>
+					</a>
+		</div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-7b164a60 elementor-section-content-middle elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="7b164a60" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-63261148" data-id="63261148" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-a6ab5ef elementor-widget elementor-widget-video" data-id="a6ab5ef" data-element_type="widget" data-settings="{&quot;video_type&quot;:&quot;hosted&quot;,&quot;controls&quot;:&quot;yes&quot;}" data-widget_type="video.default">
+				<div class="elementor-widget-container">
+					<div class="e-hosted-video elementor-wrapper elementor-open-inline">
+					<video class="elementor-video" src="https://margoforbs.ru/wp-content/uploads/2025/04/kabriolet_kreativ.mov" controls="" preload="metadata" controlsList="nodownload"></video>
+				</div>
+				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-51b63da7" data-id="51b63da7" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-e5ae5e9 title_block elementor-widget elementor-widget-heading" data-id="e5ae5e9" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span class="title_block">ВЫПУСКНАЯ СЪЕМКА  <span style="color:#fff">НА БАЛИ ИЛИ в УФЕ</span></span></h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-4be0096 elementor-widget elementor-widget-text-editor" data-id="4be0096" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<p>Я организую для вас креативную групповую видео-съемку по версии Форбс! На Бали или в Уфе. Вы испытаете мре удовольствия! И станет потрясающим инфоповодом для вашей аудитории. А так же рабочим инструментом для дальнейшего пробития баннерной слепоты и зацепки внимания аудитории в каналах продвижения</p>						</div>
+				</div>
+				<div class="elementor-element elementor-element-4deb510d elementor-widget elementor-widget-button" data-id="4deb510d" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-button-wrapper">
+			<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="#oplatit">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">ОПЛАТИТЬ</span>
+					</span>
+					</a>
+		</div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-a4171bb elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="a4171bb" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-7790dd40" data-id="7790dd40" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-be3332c title_block elementor-widget elementor-widget-heading" data-id="be3332c" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span class="title_block">2 ГОТОВЫЕ СХЕМЫ ЧАТ-БОТА С   <span style="color:#fff">ЛЕГЕНДАРНОЙ РЕФЕРАЛЬНОЙ СИСТЕМОЙ</span></span></h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-1509ed45 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="1509ed45" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-44dcf48 elementor-widget elementor-widget-text-editor" data-id="44dcf48" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<p>Схема 1: Выдача лид-магнита за подписку на канал</p><p>Схема 2: Авторизация на ваш вебинар со сбором контактов</p><p>✓Готовый бот + подробнейшая инструкция</p><p>✓Нужно только вбить параметры</p><p> </p>						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-5000a527" data-id="5000a527" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-68e51f09 elementor-widget elementor-widget-image" data-id="68e51f09" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img loading="lazy" decoding="async" width="1692" height="1482" src="https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.05.47.png" class="elementor-animation-grow attachment-full size-full wp-image-4760" alt="" srcset="https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.05.47.png 1692w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.05.47-300x263.png 300w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.05.47-1024x897.png 1024w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.05.47-768x673.png 768w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.05.47-1536x1345.png 1536w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.05.47-1320x1156.png 1320w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.05.47-600x526.png 600w" sizes="(max-width: 1692px) 100vw, 1692px" />													</div>
+				</div>
+				<div class="elementor-element elementor-element-e558443 elementor-widget elementor-widget-text-editor" data-id="e558443" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<ul><li>Возможность делать бесплатные автоматические рассылки по телеграму, вотсапу, емейлам</li><li>Формирование базы клиентов и возможность коллаборироваться</li></ul>						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-12560f8a" data-id="12560f8a" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-6bd6d51 elementor-widget elementor-widget-text-editor" data-id="6bd6d51" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<ul><li>Отдельные уведомления вам и отдельные уведомления партнерам в телеграм о заходе новых лидов (потенциальных клиентов) в бот</li><li>Возможность до 20-50% клиентов привлекать руками самой аудитории</li></ul>						</div>
+				</div>
+				<div class="elementor-element elementor-element-127c9a9 elementor-widget elementor-widget-image" data-id="127c9a9" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img loading="lazy" decoding="async" width="1375" height="1191" src="https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.02.23.png" class="elementor-animation-grow attachment-full size-full wp-image-4759" alt="" srcset="https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.02.23.png 1375w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.02.23-300x260.png 300w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.02.23-1024x887.png 1024w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.02.23-768x665.png 768w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.02.23-1320x1143.png 1320w, https://margoforbs.ru/wp-content/uploads/2025/04/Снимок-экрана-2025-04-09-в-11.02.23-600x520.png 600w" sizes="(max-width: 1375px) 100vw, 1375px" />													</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-d7a54bd elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="d7a54bd" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-d7aee76" data-id="d7aee76" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-6213c9c title_block elementor-widget elementor-widget-heading" data-id="6213c9c" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span class="title_block">ЧЕЛЛЕНДЖ <span style="color:#fff">ЖИВУ ПО ВЕРСИИ ФОРБС</span></span></h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-cdde407 elementor-widget elementor-widget-text-editor" data-id="cdde407" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<ul><li><p><span style="color: #ffffff;">Задача  &#8211; интересно отражать свои увлечения/события/выходные</span></p></li><li><p><span style="color: #ffffff;">Снимете <b>5 креативных видео о своем продукте</b></span></p></li><li><p><span style="color: #ffffff;"><b></b>Проживете самые яркие и наполненные <b>5 недель за 2025 год</b></span></p></li><li><span style="color: #ffffff;"><b>Каждый</b><b>, </b><b> кто пройдет </b><b>челлендж</b><b> – выступит на площадке  «</b><b>i-ViSiON</b><b>» (на самой конференции или в чате между конференциями):</b></span></li></ul>						</div>
+				</div>
+				<div class="elementor-element elementor-element-ecec488 elementor-widget elementor-widget-button" data-id="ecec488" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-button-wrapper">
+			<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="#oplatit">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">ОПЛАТИТЬ</span>
+					</span>
+					</a>
+		</div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-1dbd1ec elementor-section-content-middle elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="1dbd1ec" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-8d4a0ab" data-id="8d4a0ab" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-fbb50cd title_block elementor-widget elementor-widget-heading" data-id="fbb50cd" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><span class="title_block">СОЗДАДИМ СОЦИАЛЬНЫЙ ПРОЕКТ "EVENT-КАРТЫ" <span style="color:#fff">С УСИЛЕНИЕМ ВАШЕГО ЛИЧНОГО БРЕНДА</span></span></h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-1a852ed elementor-widget elementor-widget-text-editor" data-id="1a852ed" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+							<ul><li>Все лучшие креативные идеи из челленджа я напечатаю на картах</li><li>На них будут описания идей для проведения выходных и креативного их встраивания в маркетинг</li><li><b>На картах будет </b><b>QR</b><b>-код автора на </b><b>соц</b><b>. </b><b>Сеть (может быть ваш)</b></li><li>Вам карты помогут в узнаваемости и усиление личного брнеда</li><li>Экспертам-покупателям карты дадут готовые креативные идеи со сценариями и разнообразие жизни</li><li>Все средства от продажи этих карт направим в <b>благотворительность</b></li><li>Вместе мы поспособствуем развитию благосостояния людей, укреплению семей и их яркости и радости жизни</li></ul>						</div>
+				</div>
+				<div class="elementor-element elementor-element-da47507 elementor-widget elementor-widget-button" data-id="da47507" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-button-wrapper">
+			<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="#oplatit">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">ОПЛАТИТЬ</span>
+					</span>
+					</a>
+		</div>
+				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0670db8" data-id="0670db8" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-61c1c17 elementor-widget elementor-widget-image" data-id="61c1c17" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+													<img decoding="async" src="https://margoforbs.ru/wp-content/uploads/2025/04/event_cards2.png" title="event_cards2" alt="event_cards2" loading="lazy" />													</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-305c795 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="305c795" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-866cc94" data-id="866cc94" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-53fcfc0 title_block elementor-widget elementor-widget-heading" data-id="53fcfc0" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default">ВЫБЕРИТЕ     <span style="background-color: #B70606;
+	box-shadow: -1px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;">ТАРИФ УЧАСТИЯ:</span>   
+
+</span>
+</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-579d14e elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="579d14e" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-831fa0e elementor-widget elementor-widget-heading" data-id="831fa0e" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default">Цена действительна до:</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-36a231c elementor-widget elementor-widget-menu-anchor" data-id="36a231c" data-element_type="widget" data-widget_type="menu-anchor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-menu-anchor" id="oplatit"></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-beb78e1 elementor-widget elementor-widget-wpr-countdown" data-id="beb78e1" data-element_type="widget" data-widget_type="wpr-countdown.default">
+				<div class="elementor-widget-container">
+			<div class="wpr-countdown-wrap elementor-clearfix" data-type="due-date" data-show-again="0" data-actions="{&quot;hide-timer&quot;:&quot;&quot;}" data-interval="1746565140"><div class="wpr-countdown-item"><span class="wpr-countdown-number wpr-countdown-days" data-item="days"></span><span class="wpr-countdown-label" data-text="{&quot;singular&quot;:&quot;\u0414.&quot;,&quot;plural&quot;:&quot;\u0414\u043d.&quot;}">Дн.</span></div><span class="wpr-countdown-separator"><span></span><span></span></span><div class="wpr-countdown-item"><span class="wpr-countdown-number wpr-countdown-hours" data-item="hours"></span><span class="wpr-countdown-label" data-text="{&quot;singular&quot;:&quot;\u0427.&quot;,&quot;plural&quot;:&quot;\u0427.&quot;}">Ч.</span></div><span class="wpr-countdown-separator"><span></span><span></span></span><div class="wpr-countdown-item"><span class="wpr-countdown-number wpr-countdown-minutes" data-item="minutes"></span><span class="wpr-countdown-label" data-text="{&quot;singular&quot;:&quot;\u041c\u0438\u043d.&quot;,&quot;plural&quot;:&quot;\u041c\u0438\u043d.&quot;}">Мин.</span></div><span class="wpr-countdown-separator"><span></span><span></span></span><div class="wpr-countdown-item"><span class="wpr-countdown-number wpr-countdown-seconds" data-item="seconds"></span><span class="wpr-countdown-label">Сек.</span></div><span class="wpr-countdown-separator"><span></span><span></span></span></div>		</div>
+				</div>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-5558ddb elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="5558ddb" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-0856cdc" data-id="0856cdc" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-033194b elementor-widget elementor-widget-heading" data-id="033194b" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default">«ПАКЕТ - 1» <br>
+отдельно</h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-cf959d8 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="cf959d8" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">8 живых контентных вебинаров с обратной связью </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Доступ к платформе с материалами и бонусами</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Чат-бот: готовый проект для импорта с реферальной системой </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: выпускная живая групповая съемка (в Уфе или Бали)</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: 20 готовых креативных идей </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: Мастер-класс «ПИЛЮЛИ КУДАПЛАТИН»</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Возможность выступить  в чате конференции "i-ViSiON"  между конференциями </span>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-b596e2f elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="b596e2f" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="far fa-square"></i>						</span>
+										<span class="elementor-icon-list-text">Ежедневная обратная связь в групповом чате</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="far fa-square"></i>						</span>
+										<span class="elementor-icon-list-text">Личные стратегические консультации</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="far fa-square"></i>						</span>
+										<span class="elementor-icon-list-text">Групповые трекинговые встречи</span>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-e5d5473 elementor-widget elementor-widget-shortcode" data-id="e5d5473" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><p class="p1" style="text-align: center;"><span style="font-weight: 500; font-size: 36px;"><strike><span style="color: #ffffff;"><span class="woocommerce-Price-amount amount"><bdi>80.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></strike>   <span style="color: #f1c496;"><span class="woocommerce-Price-amount amount"><bdi>60.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></span></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-0133d8a elementor-widget elementor-widget-shortcode" data-id="0133d8a" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><a href="GETCOURSE_LINK_PAKET_1" class="single_add_to_cart_button button21 button alt">Оплатить</a>
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-589ebd7 elementor-widget elementor-widget-shortcode" data-id="589ebd7" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><tinkoff-create-button size="S" shopId="4950e826-bde1-467b-901c-c330f62ea8a0" showcaseId="e7113a39-0b58-40e4-8833-f2d4f7b37ff5" ui-data="productType=credit&false&view=newTab" payment-data="items.0.name=Креативная лаборатория - пакет 1&items.0.price=60000&items.0.quantity=1&sum=60000&" ></tinkoff-create-button> </div>
+				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-a180ddf" data-id="a180ddf" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-f76b481 elementor-widget elementor-widget-heading" data-id="f76b481" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default">«ПАКЕТ - 2» <br>
+Группа </h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-7f0cbe5 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="7f0cbe5" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">8 живых контентных вебинаров с <span style="background-color: rgb(37, 69, 86);">обратной связью </span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Доступ к платформе с материалами и бонусами</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Чат-бот: готовый проект для импорта с реферальной системой </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: выпускная живая групповая съемка (в Уфе или Бали)</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: 20 готовых креативных идей </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: Мастер-класс «ПИЛЮЛИ КУДАПЛАТИН»</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Возможность выступить на втором "after-party" дне конференции </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Ежедневная обратная связь в групповом чате</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">1 личная стратегическая консультация</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">6 групповых трекинговых встреч</span>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-593869a elementor-widget elementor-widget-shortcode" data-id="593869a" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><p class="p1" style="text-align: center;"><span style="font-weight: 500; font-size: 36px;"><strike><span style="color: #ffffff;"><span class="woocommerce-Price-amount amount"><bdi>220.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></strike>   <span style="color: #f1c496;"><span class="woocommerce-Price-amount amount"><bdi>165.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></span></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-f2762da elementor-widget elementor-widget-shortcode" data-id="f2762da" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><a href="GETCOURSE_LINK_PAKET_2" class="single_add_to_cart_button button21 button alt">Оплатить</a>
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-c6d982d elementor-widget elementor-widget-shortcode" data-id="c6d982d" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><tinkoff-create-button size="S" shopId="4950e826-bde1-467b-901c-c330f62ea8a0" showcaseId="e7113a39-0b58-40e4-8833-f2d4f7b37ff5" ui-data="productType=credit&false&view=newTab" payment-data="items.0.name=Креативная лаборатория - пакет 2&items.0.price=165000&items.0.quantity=1&sum=165000&" ></tinkoff-create-button> </div>
+				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-2491ba2" data-id="2491ba2" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-5e8cd77 elementor-widget elementor-widget-heading" data-id="5e8cd77" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default">«ПАКЕТ - 3» 
+<br>
+Личка с Марго</h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-ff0c4b0 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="ff0c4b0" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">8 живых контентных вебинаров   с <span style="background-color: rgb(37, 69, 86);">обратной связью </span></span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Доступ к платформе с материалами и бонусами</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Чат-бот: готовый проект для импорта с реферальной системой </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: выпускная живая групповая съемка (в Уфе или Бали)</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: 20 готовых креативных идей </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: Мастер-класс «ПИЛЮЛИ КУДАПЛАТИН»</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">4 выступления за год (1 - хедлайнером на "i-ViSiON" и 3 р в чате/ тг-канале на 500-1000 чел)</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Ежедневная личная обратная связь в  отдельном чате</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">6 личных стратегических консультаций в течение года</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">6 групповых трекинговых встреч</span>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-246d630 elementor-widget elementor-widget-shortcode" data-id="246d630" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><p class="p1" style="text-align: center;"><span style="font-weight: 500; font-size: 36px;"><strike><span style="color: #ffffff;"><span class="woocommerce-Price-amount amount"><bdi>700.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></strike>   <span style="color: #f1c496;"><span class="woocommerce-Price-amount amount"><bdi>525.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></span></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-5965b30 elementor-widget elementor-widget-shortcode" data-id="5965b30" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"> <a href="GETCOURSE_LINK_PAKET_3" class="single_add_to_cart_button button21 button alt">Оплатить</a>
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-21ea26b elementor-widget elementor-widget-shortcode" data-id="21ea26b" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><tinkoff-create-button size="S" shopId="4950e826-bde1-467b-901c-c330f62ea8a0" showcaseId="e7113a39-0b58-40e4-8833-f2d4f7b37ff5" ui-data="productType=credit&false&view=newTab" payment-data="items.0.name=Креативная лаборатория - пакет 3&items.0.price=525000&items.0.quantity=1&sum=525000&" ></tinkoff-create-button> </div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-512c80c elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="512c80c" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-944608d" data-id="944608d" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-ea5b6f2 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="ea5b6f2" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-b2bb90f" data-id="b2bb90f" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-6d09191 title_block elementor-widget elementor-widget-heading" data-id="6d09191" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default">ПОПРОБУЙТЕ 3 ДНЯ     <span style="background-color: #B70606;
+	box-shadow: -1px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;">ТЕСТ-ДРАЙВА</span> ИНДИВИДУАЛЬНОЙ РАБОТЫ  И ПОЛУЧИТЕ:
+
+</span>
+</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-04f1c8c elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="04f1c8c" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Фиксацию стоимости любого тарифа</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Аудит ваших соц. сетей, проекта и продаж от Марго Форбс</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Любой урок из базы вебинаров Марго индивидуально по ваш актуальный запрос</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Рекомендации, какая из точек роста даст эффективный прорыв</span>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-8cedeab elementor-widget elementor-widget-shortcode" data-id="8cedeab" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><p class="p1" style="text-align: left;"><span style="font-weight: 500; font-size: 36px;"><span style="color: #f1c496;"><span class="woocommerce-Price-amount amount"><bdi>7.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></span></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-96982e3 elementor-widget elementor-widget-shortcode" data-id="96982e3" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"> <a href="GETCOURSE_LINK_PROBNIK" class="single_add_to_cart_button button21 button alt">Оплатить</a>
+</div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-dce6b77 elementor-section-content-middle elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="dce6b77" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0dc5fe7" data-id="0dc5fe7" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-af139cb title_block elementor-widget elementor-widget-heading" data-id="af139cb" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"> <span style="background-color: #B70606;
+	box-shadow: -1px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;">СПИСОК "ФОРБС"</span> ИЗ КЕЙСОВ МАРГО ФОРБС
+
+</span>
+</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-e0fffb6 elementor-widget elementor-widget-smartslider" data-id="e0fffb6" data-element_type="widget" data-widget_type="smartslider.default">
+				<div class="elementor-widget-container">
+			<div class="n2-section-smartslider fitvidsignore  n2_clear" data-ssid="2" tabindex="0" role="region" aria-label="Slider"><div id="n2-ss-2-align" class="n2-ss-align"><div class="n2-padding"><div id="n2-ss-2" data-creator="Smart Slider 3" data-responsive="auto" class="n2-ss-slider n2-ow n2-has-hover n2notransition  ">
+
+
+
+<div class="n2-ss-slider-wrapper-inside">
+        <div class="n2-ss-slider-1 n2_ss__touch_element n2-ow">
+            <div class="n2-ss-slider-2 n2-ow">
+                                                <div class="n2-ss-slider-3 n2-ow">
+
+                    <div class="n2-ss-slide-backgrounds n2-ow-all"><div class="n2-ss-slide-background" data-public-id="1" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="2" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="3" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="4" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="5" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="6" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="7" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="8" data-mode="fill"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div></div>                    <div class="n2-ss-slider-4 n2-ow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" data-related-device="desktopPortrait" class="n2-ow n2-ss-preserve-size n2-ss-preserve-size--slider n2-ss-slide-limiter"></svg><div data-first="1" data-slide-duration="0" data-id="13" data-slide-public-id="1" data-title="1" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-13"><div role="note" class="n2-ss-slide--focus">1</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-dZ4H4XNrb4HT" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-ypvjRKIxdifz" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-ypvjRKIxdifz-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-CgkSx8KkFhzw" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-CgkSx8KkFhzw-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-qHK3L2MMYQve" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-qHK3L2MMYQve-inner"><div class="n2-ss-layer n2-ow n-uc-cRKuZ038T0Gw" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item1" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item1-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/AQuXx2kW2v8/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-JaQHMJu8gP1r" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-JaQHMJu8gP1r-inner"><div class="n2-ss-layer n2-ow n-uc-J60yvledwpXA" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item2" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item2-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/YX96-43hJ0k/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="3" data-slide-public-id="2" data-title="1" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-3"><div role="note" class="n2-ss-slide--focus">1</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-hTTNgjqOL3Dr" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-193f10103e636" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-193f10103e636-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-17c4459de9725" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-17c4459de9725-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-134892dbdd076" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-134892dbdd076-inner"><div class="n2-ss-layer n2-ow n-uc-OTkJcI8jES2U" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item3" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item3-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/aSpwJq7ZNgg/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-1a786af62d2c0" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-1a786af62d2c0-inner"><div class="n2-ss-layer n2-ow n-uc-15311d1d75040" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item4" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item4-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/SO7IuWKVNEs/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="33" data-slide-public-id="3" data-title="1" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-33"><div role="note" class="n2-ss-slide--focus">1</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-KSOLEoGShkuE" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-DrjTayMF57tH" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-DrjTayMF57tH-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-CNGXBaxLJ9lm" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-CNGXBaxLJ9lm-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-3ZIrWAxmLVpW" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-3ZIrWAxmLVpW-inner"><div class="n2-ss-layer n2-ow n-uc-nml6XFFXxhVb" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item5" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item5-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/ustUJbKHka0/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-oIzet9203Zi3" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-oIzet9203Zi3-inner"><div class="n2-ss-layer n2-ow n-uc-WhNUXY1SO1rG" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item6" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item6-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/6kdO4umGlCM/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="9" data-slide-public-id="4" data-title="2" data-haslink="1" data-href="https://youtu.be/aSpwJq7ZNgg" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-9"><div role="note" class="n2-ss-slide--focus">2</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-1blEfkQetAOQ" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-9sUIV9oaO13b" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-9sUIV9oaO13b-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-npAZMj3az7jV" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-npAZMj3az7jV-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-xhLhkotQsg9j" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-xhLhkotQsg9j-inner"><div class="n2-ss-layer n2-ow n-uc-WxtbSVOmoU7C" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item7" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item7-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/a8pCcJtE6xg/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-U4u1iu3epdus" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-U4u1iu3epdus-inner"><div class="n2-ss-layer n2-ow n-uc-1e998fb99d2de" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item8" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item8-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/nI0PECScDQI/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="14" data-slide-public-id="5" data-title="2" data-haslink="1" data-href="https://youtu.be/aSpwJq7ZNgg" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-14"><div role="note" class="n2-ss-slide--focus">2</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-8xGteRiYE9xs" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-3a8SXUDAZlbv" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-3a8SXUDAZlbv-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-xRQWV78ObYP7" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-xRQWV78ObYP7-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-Zn4tH7vjfSIs" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-Zn4tH7vjfSIs-inner"><div class="n2-ss-layer n2-ow n-uc-mMocK9dUUYtW" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item9" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item9-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/hHCdlq2gv1E/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-5Uu7WGacnrP9" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-5Uu7WGacnrP9-inner"><div class="n2-ss-layer n2-ow n-uc-lYr581WFAkFn" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item10" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item10-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/C1az6qxbKKk/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="10" data-slide-public-id="6" data-title="3" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-10"><div role="note" class="n2-ss-slide--focus">3</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-Dv551pFbhrk3" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-SNOkk3prtm5l" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-SNOkk3prtm5l-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-FgUpFDAVvBCl" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-FgUpFDAVvBCl-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-kmHaolUJ71fL" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-kmHaolUJ71fL-inner"><div class="n2-ss-layer n2-ow n-uc-VKDtOUp4izw5" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item11" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item11-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/CFNEgramdfU/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-vKFNDHfCdSu7" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-vKFNDHfCdSu7-inner"><div class="n2-ss-layer n2-ow n-uc-13a569cff7c34" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item12" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item12-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/a5rkyMfSdNc/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="12" data-slide-public-id="7" data-title="5" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-12"><div role="note" class="n2-ss-slide--focus">5</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-rZHEASUOKHzu" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-BQU2PsXD5Rbs" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-BQU2PsXD5Rbs-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-kvx41G6QFXuh" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-kvx41G6QFXuh-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-hQbf5LTVyxS5" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-hQbf5LTVyxS5-inner"><div class="n2-ss-layer n2-ow n-uc-WStn0HKICfud" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item13" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item13-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/ePP6_r8bhwI/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-BIibCyvYEYQS" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-BIibCyvYEYQS-inner"><div class="n2-ss-layer n2-ow n-uc-JOQBMJVg8KfO" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item14" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item14-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/Ec0QairvDSk/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div><div data-slide-duration="0" data-id="11" data-slide-public-id="8" data-title="4" data-haslink="1" data-href="https://youtu.be/eO8dc9qrl4A" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-11"><div role="note" class="n2-ss-slide--focus">4</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-bSYM6Lf6zzpH" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-cPM1f7IuSgwr" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-cPM1f7IuSgwr-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-EflgkDssAeMp" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-EflgkDssAeMp-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-ZsQ82GIxB1ua" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-ZsQ82GIxB1ua-inner"><div class="n2-ss-layer n2-ow n-uc-RMMlAFlZ7Xr5" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item15" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item15-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/IC0MwZyQZiI/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-cEx3xLZvpul9" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-cEx3xLZvpul9-inner"><div class="n2-ss-layer n2-ow n-uc-1b9cc65df2a97" data-pm="normal" data-sstype="layer"><div id="n2-ss-2item16" class="n2_ss_video_player n2-ss-item-content n2-ow-all" data-aspect-ratio="16:9"><div class="n2_ss_video_player__placeholder" ></div><div id="n2-ss-2item16-frame"></div><div class="n2_ss_video_player__cover" data-force-pointer=""><img loading="lazy" decoding="async" class="n2_ss_video_cover skip-lazy" alt="Воспроизведение" loading="lazy" width="480" height="360" data-skip-lazy="1" src="https://i.ytimg.com/vi/aSpwJq7ZNgg/hqdefault.jpg" /><img decoding="async" class="n2_ss_video_play_btn skip-lazy" data-skip-lazy="1" width="48" height="48" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyNCIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjYiLz4KICAgIDxwYXRoIGZpbGw9IiNGRkYiCiAgICAgICAgICBkPSJNMTkuOCAzMmMtLjEyNCAwLS4yNDctLjAyOC0uMzYtLjA4LS4yNjQtLjExNi0uNDM2LS4zNzUtLjQ0LS42NjRWMTYuNzQ0Yy4wMDUtLjI5LjE3Ni0uNTUuNDQtLjY2Ni4yNzMtLjEyNi41OTItLjEuODQuMDdsMTAuNCA3LjI1N2MuMi4xMzIuMzIuMzU1LjMyLjU5NXMtLjEyLjQ2My0uMzIuNTk1bC0xMC40IDcuMjU2Yy0uMTQuMS0uMzEuMTUtLjQ4LjE1eiIvPgo8L3N2Zz4=" alt="Play"></div></div></div></div></div></div></div></div></div></div></div></div></div>                    </div>
+
+                                    </div>
+            </div>
+        </div>
+        <div class="n2-ss-slider-controls n2-ss-slider-controls-absolute-left-center"><div style="--widget-offset:15px;" class="n2-ss-widget n2-style-107cb0e4b96e295f0c4852cfc0854d07-heading nextend-arrow n2-ow-all nextend-arrow-previous  nextend-arrow-animated-fade" id="n2-ss-2-arrow-previous" role="button" aria-label="previous arrow" tabindex="0"><img loading="lazy" decoding="async" width="32" height="32" class="skip-lazy" data-skip-lazy="1" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj4KICAgIDxwYXRoIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOCIgZmlsbC1ydWxlPSJldmVub2RkIgogICAgICAgICAgZD0iTTE4Ljk5NTggOC45OTA3YzAtLjQyNC0uMjA0LS43MjMtLjYxLS44OTgtLjQwOS0uMTczLS43NzItLjEwNC0xLjA5My4yMDlsLTcuMDA2IDYuOTc1Yy0uMjAxLjE5OS0uMjk3LjQzNy0uMjg2LjcxNiAwIC4yNjcuMDk2LjQ5OC4yODYuNjg5bDcuMDA2IDcuMDAxYy4zMjEuMzIxLjY4NC4zODkgMS4wOTMuMjA5LjQwNi0uMTc0LjYxLS40ODIuNjEtLjkyMlY4Ljk5MDd6Ii8+Cjwvc3ZnPg==" alt="previous arrow"></div></div><div class="n2-ss-slider-controls n2-ss-slider-controls-absolute-right-center"><div style="--widget-offset:15px;" class="n2-ss-widget n2-style-107cb0e4b96e295f0c4852cfc0854d07-heading nextend-arrow n2-ow-all nextend-arrow-next  nextend-arrow-animated-fade" id="n2-ss-2-arrow-next" role="button" aria-label="next arrow" tabindex="0"><img loading="lazy" decoding="async" width="32" height="32" class="skip-lazy" data-skip-lazy="1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0xMiA4Ljk5YzAtLjQyMy4yMDQtLjcyMi42MS0uODk3LjQwOC0uMTczLjc3Mi0uMTA0IDEuMDkyLjIxbDcuMDA2IDYuOTc0Yy4yMDIuMi4yOTguNDM3LjI4Ny43MTYgMCAuMjY3LS4wOTYuNDk4LS4yODcuNjlsLTcuMDA2IDdjLS4zMi4zMi0uNjg0LjM5LTEuMDkyLjIxLS40MDYtLjE3NS0uNjEtLjQ4My0uNjEtLjkyM1Y4Ljk5eiIKICAgICAgICAgIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOCIgZmlsbC1ydWxlPSJldmVub2RkIi8+Cjwvc3ZnPg==" alt="next arrow"></div></div></div></div><ss3-loader></ss3-loader></div></div><div class="n2_clear"></div></div>		</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-d10f3aa elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="d10f3aa" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-2cc6d61" data-id="2cc6d61" data-element_type="column">
+			<div class="elementor-widget-wrap">
+							</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-d9474d5 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="d9474d5" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-2cfd5d3" data-id="2cfd5d3" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-534d806 title_block elementor-widget elementor-widget-heading" data-id="534d806" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default">ВЫБЕРИТЕ     <span style="background-color: #B70606;
+	box-shadow: -1px 0 0 #B70606, 5px 0 0 #B70606; padding: 5px 0; color: #FFFFFF;">ТАРИФ УЧАСТИЯ:</span>   
+
+</span>
+</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-82e99db elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="82e99db" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-1438ecb elementor-widget elementor-widget-heading" data-id="1438ecb" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default">Цена действительна до:</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-c988f8b elementor-widget elementor-widget-wpr-countdown" data-id="c988f8b" data-element_type="widget" data-widget_type="wpr-countdown.default">
+				<div class="elementor-widget-container">
+			<div class="wpr-countdown-wrap elementor-clearfix" data-type="due-date" data-show-again="0" data-actions="{&quot;hide-timer&quot;:&quot;&quot;}" data-interval="1746565140"><div class="wpr-countdown-item"><span class="wpr-countdown-number wpr-countdown-days" data-item="days"></span><span class="wpr-countdown-label" data-text="{&quot;singular&quot;:&quot;\u0414.&quot;,&quot;plural&quot;:&quot;\u0414\u043d.&quot;}">Дн.</span></div><span class="wpr-countdown-separator"><span></span><span></span></span><div class="wpr-countdown-item"><span class="wpr-countdown-number wpr-countdown-hours" data-item="hours"></span><span class="wpr-countdown-label" data-text="{&quot;singular&quot;:&quot;\u0427.&quot;,&quot;plural&quot;:&quot;\u0427.&quot;}">Ч.</span></div><span class="wpr-countdown-separator"><span></span><span></span></span><div class="wpr-countdown-item"><span class="wpr-countdown-number wpr-countdown-minutes" data-item="minutes"></span><span class="wpr-countdown-label" data-text="{&quot;singular&quot;:&quot;\u041c\u0438\u043d.&quot;,&quot;plural&quot;:&quot;\u041c\u0438\u043d.&quot;}">Мин.</span></div><span class="wpr-countdown-separator"><span></span><span></span></span><div class="wpr-countdown-item"><span class="wpr-countdown-number wpr-countdown-seconds" data-item="seconds"></span><span class="wpr-countdown-label">Сек.</span></div><span class="wpr-countdown-separator"><span></span><span></span></span></div>		</div>
+				</div>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-5d5a410 elementor-section-boxed elementor-section-height-default elementor-section-height-default wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no" data-id="5d5a410" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-d269f28" data-id="d269f28" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-dccf78a elementor-widget elementor-widget-heading" data-id="dccf78a" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default">«ПАКЕТ - 1» </h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-19eabc2 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="19eabc2" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">8 живых контентных вебинаров с возможностью задать вопросы</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Доступ к платформе с материалами и бонусами</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Чат-бот: готовый проект для импорта с реферальной системой </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: выпускная живая групповая съемка (в Уфе или Бали)</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: 20 готовых креативных идей </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: Мастер-класс «ПИЛЮЛИ КУДАПЛАТИН»</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Возможность выступить  в чате конференции "i-ViSiON"  между конференциями </span>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-431f8b0 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="431f8b0" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="far fa-square"></i>						</span>
+										<span class="elementor-icon-list-text">Личные стратегические консультации</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="far fa-square"></i>						</span>
+										<span class="elementor-icon-list-text">Ежедневная обратная связь в групповом чате</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="far fa-square"></i>						</span>
+										<span class="elementor-icon-list-text">6 групповых трекинговых встреч</span>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-e251a57 elementor-widget elementor-widget-shortcode" data-id="e251a57" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><p class="p1" style="text-align: center;"><span style="font-weight: 500; font-size: 36px;"><strike><span style="color: #ffffff;"><span class="woocommerce-Price-amount amount"><bdi>80.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></strike>   <span style="color: #f1c496;"><span class="woocommerce-Price-amount amount"><bdi>60.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></span></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-c1ffe0c elementor-widget elementor-widget-shortcode" data-id="c1ffe0c" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><a href="GETCOURSE_LINK_PAKET_1" class="single_add_to_cart_button button21 button alt">Оплатить</a>
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-927d9e7 elementor-widget elementor-widget-shortcode" data-id="927d9e7" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><tinkoff-create-button size="S" shopId="4950e826-bde1-467b-901c-c330f62ea8a0" showcaseId="e7113a39-0b58-40e4-8833-f2d4f7b37ff5" ui-data="productType=credit&false&view=newTab" payment-data="items.0.name=Креативная лаборатория - пакет 1&items.0.price=60000&items.0.quantity=1&sum=60000&" ></tinkoff-create-button> </div>
+				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-f75f518" data-id="f75f518" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-7c4d8a3 elementor-widget elementor-widget-heading" data-id="7c4d8a3" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default">«ПАКЕТ - 2» </h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-57791db elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="57791db" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">8 живых контентных вебинаров с возможностью задать вопросы</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Доступ к платформе с материалами и бонусами</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Чат-бот: готовый проект для импорта с реферальной системой </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: выпускная живая групповая съемка (в Уфе или Бали)</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: 20 готовых креативных идей </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text"><img decoding="async" draggable="false" role="img" class="emoji" alt="🎁" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f381.svg">Бонус: Мастер-класс «ПИЛЮЛИ КУДАПЛАТИН»</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Возможность выступить на «after-party» дне конференции (всем кто выполнит челлендж) </span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">1 личная стратегическая консультация</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">Ежедневная обратная связь в групповом чате</span>
+									</li>
+								<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="8" height="9" viewBox="0 0 8 9" fill="none"><rect y="0.612305" width="8" height="8" fill="url(#paint0_linear_557_320)"></rect><defs><linearGradient id="paint0_linear_557_320" x1="4" y1="0.612305" x2="4" y2="8.6123" gradientUnits="userSpaceOnUse"><stop stop-color="#F1C496"></stop><stop offset="0.286458" stop-color="#BE9463"></stop><stop offset="0.666667" stop-color="#F1C496"></stop></linearGradient></defs></svg>						</span>
+										<span class="elementor-icon-list-text">6 групповых трекинговых встреч</span>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-3f15542 elementor-widget elementor-widget-shortcode" data-id="3f15542" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><p class="p1" style="text-align: center;"><span style="font-weight: 500; font-size: 36px;"><strike><span style="color: #ffffff;"><span class="woocommerce-Price-amount amount"><bdi>220.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></strike>   <span style="color: #f1c496;"><span class="woocommerce-Price-amount amount"><bdi>165.000&nbsp;<span class="woocommerce-Price-currencySymbol">&#8381;</span></bdi></span></span></span></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-0d1768c elementor-widget elementor-widget-shortcode" data-id="0d1768c" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><a href="GETCOURSE_LINK_PAKET_2" class="single_add_to_cart_button button21 button alt">Оплатить</a>
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-f5afb38 elementor-widget elementor-widget-shortcode" data-id="f5afb38" data-element_type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-shortcode"><tinkoff-create-button size="S" shopId="4950e826-bde1-467b-901c-c330f62ea8a0" showcaseId="e7113a39-0b58-40e4-8833-f2d4f7b37ff5" ui-data="productType=credit&false&view=newTab" payment-data="items.0.name=Креативная лаборатория - пакет 2&items.0.price=165000&items.0.quantity=1&sum=165000&" ></tinkoff-create-button> </div>
+				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-46b8db7" data-id="46b8db7" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-865d5a6 elementor-widget elementor-widget-heading" data-id="865d5a6" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default">«ПАКЕТ - 3» </h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-d7780c2 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="d7780c2" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+
+<!-- jQuery (нужен для Elementor) -->
+<script src="https://margoforbs.ru/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script src="https://margoforbs.ru/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+
+<!-- Elementor JS -->
+<script src="https://margoforbs.ru/wp-includes/js/dist/hooks.min.js"></script>
+<script src="https://margoforbs.ru/wp-includes/js/dist/i18n.min.js"></script>
+<script src="https://margoforbs.ru/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.24.3"></script>
+<script src="https://margoforbs.ru/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.24.3"></script>
+<script>
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Поделиться в Facebook","shareOnTwitter":"Поделиться в Twitter","pinIt":"Запинить","download":"Скачать","downloadImage":"Скачать изображение","fullscreen":"Во весь экран","zoom":"Увеличение","share":"Поделиться","playVideo":"Проиграть видео","previous":"Назад","next":"Далее","close":"Закрыть"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Мобильный","value":767,"default_value":767,"direction":"max","is_enabled":true},"tablet":{"label":"Планшет","value":1024,"default_value":1024,"direction":"max","is_enabled":true}}},"version":"3.24.3","is_static":false,"experimentalFeatures":{"e_swiper_latest":true},"urls":{"assets":"https:\/\/margoforbs.ru\/wp-content\/plugins\/elementor\/assets\/"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"body_background_background":"gradient","active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes"},"post":{"id":4696,"title":"Kreativnaya Laboratoriya Forbes","excerpt":"","featuredImage":false}};
+</script>
+<script src="https://margoforbs.ru/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.24.3"></script>
+<script src="https://margoforbs.ru/wp-content/plugins/royal-elementor-addons/assets/js/frontend.min.js?ver=1.3.986"></script>
+
+<!-- Tinkoff рассрочка -->
+<script src="https://forma.tinkoff.ru/static/onlineScript.js"></script>
+
+<!-- Smart Slider -->
+<script src="https://margoforbs.ru/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/n2.min.js"></script>
+<script src="https://margoforbs.ru/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/smartslider-frontend.min.js"></script>
