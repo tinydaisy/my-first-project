@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:margoforbs.ru)",
+      "Bash(/usr/bin/python3:*)"
+    ]
+  }
+}

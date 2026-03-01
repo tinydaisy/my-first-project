@@ -1,0 +1,80 @@
+/**
+ * Theme Name:     Futurio Child Yes
+ * Author:         Margarita Forbs
+ * Template:       futurio
+ * Text Domain:	   futurio-child
+ * Description:    Futurio is a lightweight, fast and customizable free multi-purpose and WooCommerce WordPress theme, suitable for business, portfolio, creative, and photography sites, eCommerce shops, landing pages, blogs or WooCommerce storefronts. Futurio works perfectly with all page builders, like Elementor, Beaver Builder, King Composer, Brizy, Visual Composer, SiteOrigin, Divi or Gutenberg, and supports most free and premium WordPress plugins, like WooCommerce, Jetpack, Contact Form 7, Yoast SEO and many more. Futurio is responsive, SEO friendly, WPML, translation and RTL ready, and comes with a 1-click-demo-import feature. Demos ready for download: https://futuriowp.com/demos/
+ */
+
+@import url("../futurio/style.css");
+
+/* Contact Form 7 Submit Button 
+/***Стили для CF7 вариант2***/
+
+
+.wpcf7-submit{
+	background: rgb(255,207,164);
+	background: linear-gradient(45deg, rgba(255,207,164,1) 0%, rgba(184,137,94,1) 15%, rgba(198,151,108,1) 85%, 		rgba(255,207,164,1) 100%);
+	font-weight: 500;
+	border-radius:20px;
+	margin-top: 20px;
+	margin-left: 5px;
+	border-width: 0px;
+	min-width: 100%;
+	color: #25455d;
+	border-style: none;
+}
+
+
+.forbs_button{
+	background: rgb(255,207,164);
+	background: linear-gradient(45deg, rgba(255,207,164,1) 0%, rgba(184,137,94,1) 15%, rgba(198,151,108,1) 85%, 		rgba(255,207,164,1) 100%);
+	font-weight: 500;
+	border-radius:20px;
+	margin-top: 20px;
+	margin-left: 5px;
+	border-width: 0px;
+	min-width: 100%;
+	color: #25455d;
+	border-style: none;
+}
+
+.wpcf7-text{
+	color: #25455d;
+	font-weight: 500;
+	border-radius: 7px;
+	margin-top: 20px;
+	margin-left: 5px;
+}
+
+
+
+.forbs_class {
+	color: #f1c496; /*синий #25455d*/
+
+}
+
+.elementor-tab-title
+{
+	text-align: center;
+
+	
+}
+.elementor-tab-title.elementor-active {
+	background: rgb(255,207,164);
+	background: linear-gradient(45deg, rgba(255,207,164,1) 0%, rgba(184,137,94,1) 30%, rgba(198,151,108,1) 60%, 		rgba(255,207,164,1) 100%);
+    width: 150px;
+    border-radius: 0px;
+    border-width: 0px;
+}
+
+
+/* Изменить цвет кнопки */ 
+.woocommerce button.button.alt, .woocommerce-page button.button.alt, .woocommerce a.button.alt, .woocommerce-page a.button.alt, .woocommerce button.button, .woocommerce-page button.button, .woocommerce a.button, .woocommerce-page a.button 
+{
+    background-color: #f1c496; /*синий #25455d*/
+	color: #ffffff;
+}
+
+
+
